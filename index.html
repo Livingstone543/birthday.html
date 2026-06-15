@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Happy Birthday, Maame Efuaa Banyiwa! 🎉</title>
+    <!-- Google Fonts for a festive & elegant look -->
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Fredoka+One&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 (free icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #fff0e0 0%, #fee3c0 100%);
+            font-family: 'Quicksand', sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        /* animated confetti background */
+        .confetti-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+            overflow: hidden;
+        }
+
+        .confetti {
+            position: absolute;
+            width: 12px;
+            height: 20px;
+            background: linear-gradient(135deg, #f9a825, #ff7043);
+            opacity: 0.7;
+            animation: fall 8s linear infinite;
+        }
+
+        @keyframes fall {
+            0% { transform: translateY(-20vh) rotate(0deg); opacity: 0.8; }
+            100% { transform: translateY(120vh) rotate(360deg); opacity: 0; }
+        }
+
+        /* main card - elegant warm design */
+        .birthday-card {
+            position: relative;
+            z-index: 10;
+            max-width: 900px;
+            width: 100%;
+            background: rgba(255, 252, 245, 0.97);
+            backdrop-filter: blur(3px);
+            border-radius: 70px 70px 80px 80px;
+            box-shadow: 0 30px 50px rgba(0, 0, 0, 0.2), 0 10px 20px rgba(0, 0, 0, 0.1), inset 0 1px 4px rgba(255,255,240,0.9);
+            overflow: hidden;
+            transition: transform 0.3s ease;
+            text-align: center;
+            padding-bottom: 2rem;
+        }
+
+        .birthday-card:hover {
+            transform: scale(1.01);
+        }
+
+        /* hero header with gradient */
+        .hero {
+            background: linear-gradient(125deg, #e98a3e, #d45c2c, #f5b642);
+            padding: 2.5rem 1.5rem 2rem;
+            color: white;
+            position: relative;
+        }
+
+        .hero i {
+            font-size: 4.5rem;
+            filter: drop-shadow(2px 6px 12px rgba(0,0,0,0.2));
+            display: inline-block;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-12px); }
+        }
+
+        h1 {
+            font-family: 'Fredoka One', cursive;
+            font-size: 3.4rem;
+            letter-spacing: 2px;
+            margin: 0.5rem 0 0.2rem;
+            text-shadow: 3px 3px 0 #9b3b18;
+            word-break: keep-all;
+        }
+
+        .greeting-name {
+            font-size: 2rem;
+            font-weight: 700;
+            background: rgba(255,245,200,0.35);
+            display: inline-block;
+            padding: 0.3rem 1.8rem;
+            border-radius: 60px;
+            backdrop-filter: blur(5px);
+            margin-top: 0.8rem;
+            font-family: 'Playfair Display', serif;
+            letter-spacing: 1px;
+        }
+
+        /* main message area */
+        .message-area {
+            padding: 2rem 2rem 1rem;
+        }
+
+        .birthday-message {
+            background: #fffaf2;
+            border-radius: 54px;
+            padding: 1.8rem 2rem;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05), inset 0 1px 0 white;
+            border: 1px solid #ffddb0;
+        }
+
+        .birthday-message p {
+            font-size: 1.28rem;
+            line-height: 1.55;
+            font-weight: 500;
+            color: #5e3a1f;
+            margin-bottom: 1rem;
+        }
+
+        .highlight {
+            font-size: 1.55rem;
+            font-weight: 700;
+            color: #e6532e;
+            background: linear-gradient(120deg, #ffe6c7, #fff0df);
+            display: inline-block;
+            padding: 0.15rem 1.2rem;
+            border-radius: 40px;
+        }
+
+        .name-special {
+            font-weight: 800;
+            color: #c7451e;
+            background: #ffefdb;
+            padding: 0 6px;
+            border-radius: 20px;
+            display: inline-block;
+        }
+
+        /* wishes grid */
+        .wishes-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            margin: 2rem 0 1.2rem;
+        }
+
+        .wish-item {
+            background: white;
+            border-radius: 48px;
+            padding: 0.9rem 1.2rem;
+            width: auto;
+            min-width: 150px;
+            flex: 1 0 auto;
+            max-width: 200px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            transition: all 0.2s;
+            border-bottom: 4px solid #f6a45c;
+        }
+
+        .wish-item i {
+            font-size: 2.2rem;
+            color: #ff8c42;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .wish-item span {
+            font-weight: 600;
+            color: #ad5a2a;
+            font-size: 1rem;
+        }
+
+        /* cake and special decoration */
+        .cake-section {
+            margin: 1rem 0 1rem;
+            background: #ffefe1;
+            border-radius: 60px;
+            padding: 1rem 1.5rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .cake-icon {
+            font-size: 2.8rem;
+            animation: wiggle 2s infinite ease;
+        }
+
+        @keyframes wiggle {
+            0%, 100% { transform: rotate(0deg); }
+            25% { transform: rotate(8deg); }
+            75% { transform: rotate(-6deg); }
+        }
+
+        .candle-count {
+            font-size: 1.4rem;
+            font-weight: bold;
+            background: white;
+            border-radius: 50px;
+            padding: 0.3rem 1.3rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: inset 0 0 0 2px #ffd966, 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        /* gift button interactive */
+        .gift-area {
+            margin: 2rem 0 1rem;
+        }
+
+        .btn-gift {
+            background: linear-gradient(95deg, #f7971e, #ffc107);
+            border: none;
+            padding: 1rem 2rem;
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #3d2a1a;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: 0.2s;
+            font-family: 'Quicksand', sans-serif;
+            box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .btn-gift i {
+            font-size: 1.4rem;
+            transition: transform 0.2s;
+        }
+
+        .btn-gift:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 18px 25px rgba(0,0,0,0.15);
+            background: linear-gradient(95deg, #ffaa33, #ffdd55);
+        }
+
+        .btn-gift:active {
+            transform: translateY(2px);
+        }
+
+        .surprise-message {
+            margin-top: 1.5rem;
+            background: #fff0d4;
+            border-radius: 64px;
+            padding: 1rem 1.8rem;
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #b3512a;
+            transition: all 0.3s;
+            border-left: 8px solid #ffaa44;
+            text-align: center;
+        }
+
+        /* footer signature */
+        .footer {
+            margin-top: 2rem;
+            font-size: 1rem;
+            color: #c18048;
+            border-top: 2px dashed #ffcf9a;
+            padding-top: 1.2rem;
+            display: inline-block;
+            width: 85%;
+        }
+
+        /* responsive tweaks */
+        @media (max-width: 680px) {
+            h1 { font-size: 2.2rem; }
+            .greeting-name { font-size: 1.3rem; padding: 0.2rem 1rem; }
+            .birthday-message p { font-size: 1rem; }
+            .wish-item { min-width: 120px; }
+            .hero { padding: 1.8rem 1rem; }
+            .message-area { padding: 1.5rem; }
+        }
+
+        /* floating balloons animation */
+        .balloon {
+            position: fixed;
+            bottom: -80px;
+            pointer-events: none;
+            z-index: 25;
+            font-size: 2.5rem;
+            animation: floatUp 7s ease-in forwards;
+        }
+
+        @keyframes floatUp {
+            0% { transform: translateY(0) rotate(0deg); opacity: 0.9; bottom: -20px; }
+            100% { transform: translateY(-120vh) rotate(12deg); opacity: 0; bottom: 120%; }
+        }
+
+        /* little sparkles */
+        .spark {
+            position: fixed;
+            pointer-events: none;
+            font-size: 1.2rem;
+            animation: sparkPop 0.8s ease-out forwards;
+            z-index: 30;
+        }
+
+        @keyframes sparkPop {
+            0% { opacity: 1; transform: scale(0.5); }
+            100% { opacity: 0; transform: scale(1.5) translateY(-20px); }
+        }
+    </style>
+</head>
+<body>
+
+<div class="confetti-bg" id="confettiContainer"></div>
+
+<div class="birthday-card">
+    <div class="hero">
+        <i class="fas fa-birthday-cake"></i>
+        <h1>HAPPY BIRTHDAY!</h1>
+        <div class="greeting-name">
+            🎉 Maame Efuaa Banyiwa 🎉
+        </div>
+    </div>
+
+    <div class="message-area">
+        <div class="birthday-message">
+            <p>✨ <strong>To the wonderful <span class="name-special">Maame Efuaa Banyiwa</span>,</strong> ✨</p>
+            <p>Today, the sun shines brighter, the birds sing sweeter, and the world celebrates <span class="highlight">YOU</span>! 🌟<br>
+            Your strength, your smile, and your beautiful heart make every day special. May this new year of your life overflow with boundless joy, incredible adventures, and dreams come true.</p>
+            <p>May your day be wrapped in laughter, sprinkled with love, and topped with the sweetest cake ever! 🎂🎁💖</p>
+        </div>
+
+        <!-- beautiful wishes grid -->
+        <div class="wishes-grid">
+            <div class="wish-item"><i class="fas fa-heart" style="color:#ff5e6b;"></i><span>Endless Joy & Love</span></div>
+            <div class="wish-item"><i class="fas fa-chart-line" style="color:#47b5a5;"></i><span>Great Success</span></div>
+            <div class="wish-item"><i class="fas fa-laugh-beam" style="color:#f4b942;"></i><span>Unforgettable Laughs</span></div>
+            <div class="wish-item"><i class="fas fa-hand-sparkles" style="color:#dd88aa;"></i><span>Magic Moments</span></div>
+        </div>
+
+        <!-- special cake & candle area -->
+        <div class="cake-section">
+            <div class="cake-icon">🎂🧁🍰🎈</div>
+            <div class="candle-count">
+                <i class="fas fa-candle-holder"></i> Blow a candle, make a wish <i class="fas fa-candle-holder"></i>
+            </div>
+            <div class="cake-icon">✨🎉🎊</div>
+        </div>
+
+        <!-- interactive gift button with surprise message -->
+        <div class="gift-area">
+            <button class="btn-gift" id="surpriseBtn">
+                <i class="fas fa-gift"></i> Open your surprise, Maame Efuaa!
+                <i class="fas fa-arrow-right"></i>
+            </button>
+            <div id="surpriseBox" class="surprise-message" style="display: none;">
+                🎁✨ SURPRISE, MAAME EFUAA BANYIWA! ✨🎁<br>
+                🌟 A special wish just for you: May every step you take be blessed, every dream you hold blossom, and every day feel like a celebration. 🌟<br>
+                🕯️ Sending you warm hugs, radiant energy, and a galaxy of happiness! 🥳💫
+            </div>
+        </div>
+
+        <div class="footer">
+            <i class="fas fa-crown"></i> With deepest love & birthday cheers — from those who adore you  <i class="fas fa-smile-wink"></i><br>
+            <span style="font-size: 0.85rem;">🎵 Dance, laugh, and shine — it's YOUR glorious day 🎵</span>
+        </div>
+    </div>
+</div>
+
+<script>
+    // 1. create abundant confetti background
+    function createConfetti() {
+        const container = document.getElementById('confettiContainer');
+        const colors = ['#ffad60', '#ff7e5e', '#f6d365', '#f9c270', '#f9a26c', '#f2c94c', '#e26d5c', '#ffc285', '#f7b787', '#ffaa66'];
+        for (let i = 0; i < 150; i++) {
+            const conf = document.createElement('div');
+            conf.classList.add('confetti');
+            const sizeW = Math.floor(Math.random() * 14 + 6);
+            const sizeH = Math.floor(Math.random() * 20 + 8);
+            conf.style.width = sizeW + 'px';
+            conf.style.height = sizeH + 'px';
+            conf.style.background = colors[Math.floor(Math.random() * colors.length)];
+            conf.style.left = Math.random() * 100 + '%';
+            conf.style.animationDuration = Math.random() * 5 + 4 + 's';
+            conf.style.animationDelay = Math.random() * 6 + 's';
+            conf.style.borderRadius = Math.random() > 0.6 ? '50%' : '2px';
+            conf.style.opacity = Math.random() * 0.7 + 0.3;
+            container.appendChild(conf);
+        }
+    }
+    createConfetti();
+
+    // helper: burst extra confetti for celebrations
+    function burstExtraConfetti(count = 50) {
+        const container = document.getElementById('confettiContainer');
+        for (let i = 0; i < count; i++) {
+            const conf = document.createElement('div');
+            conf.classList.add('confetti');
+            const sizeW = Math.floor(Math.random() * 12 + 5);
+            const sizeH = Math.floor(Math.random() * 16 + 7);
+            conf.style.width = sizeW + 'px';
+            conf.style.height = sizeH + 'px';
+            conf.style.background = ['#FFD966', '#FFB347', '#FF6B6B', '#C44569', '#F7D794', '#f4a261', '#e76f51'][Math.floor(Math.random()*7)];
+            conf.style.left = Math.random() * 100 + '%';
+            conf.style.animationDuration = Math.random() * 2.5 + 1.8 + 's';
+            conf.style.position = 'absolute';
+            conf.style.top = '-20px';
+            conf.style.animation = 'fall 2.2s linear forwards';
+            conf.style.opacity = '0.95';
+            container.appendChild(conf);
+            setTimeout(() => { conf.remove(); }, 2300);
+        }
+    }
+
+    // launch floating balloons with different emojis
+    function launchBalloons(count = 18) {
+        const balloonEmojis = ['🎈', '🎈', '🎈', '🎈', '🎈', '🎈', '🎉', '✨', '🎀', '🎊', '🎈', '🎈', '🎂', '🎁'];
+        for (let i = 0; i < count; i++) {
+            const balloon = document.createElement('div');
+            balloon.classList.add('balloon');
+            const randomEmoji = balloonEmojis[Math.floor(Math.random() * balloonEmojis.length)];
+            balloon.innerHTML = randomEmoji;
+            balloon.style.left = Math.random() * 90 + 5 + '%';
+            balloon.style.fontSize = (Math.random() * 1.8 + 1.8) + 'rem';
+            balloon.style.animationDuration = Math.random() * 5 + 5 + 's';
+            balloon.style.animationDelay = Math.random() * 0.9 + 's';
+            document.body.appendChild(balloon);
+            balloon.addEventListener('animationend', () => balloon.remove());
+        }
+    }
+
+    // create sparkling stars on click
+    function createSparks(x, y) {
+        for (let i = 0; i < 14; i++) {
+            const spark = document.createElement('div');
+            spark.classList.add('spark');
+            spark.innerHTML = ['✨', '⭐', '🌟', '💫', '🎇'][Math.floor(Math.random() * 5)];
+            spark.style.left = (x + (Math.random() - 0.5) * 70) + 'px';
+            spark.style.top = (y + (Math.random() - 0.5) * 70) + 'px';
+            spark.style.position = 'fixed';
+            spark.style.fontSize = (Math.random() * 1 + 0.8) + 'rem';
+            document.body.appendChild(spark);
+            setTimeout(() => spark.remove(), 800);
+        }
+    }
+
+    // surprise button logic + personalization
+    const surpriseBtn = document.getElementById('surpriseBtn');
+    const surpriseBox = document.getElementById('surpriseBox');
+
+    surpriseBtn.addEventListener('click', (event) => {
+        // get click coordinates for sparkles
+        const rect = surpriseBtn.getBoundingClientRect();
+        const centerX = rect.left + rect.width / 2;
+        const centerY = rect.top + rect.height / 2;
+        createSparks(centerX, centerY);
+
+        // show the surprise message if hidden
+        if (surpriseBox.style.display === 'none' || surpriseBox.style.display === '') {
+            surpriseBox.style.display = 'block';
+            // add subtle pop
+            surpriseBox.style.transform = 'scale(0.97)';
+            setTimeout(() => { surpriseBox.style.transform = 'scale(1)'; }, 120);
+        } else {
+            // if already visible, give a gentle flash effect
+            surpriseBox.style.backgroundColor = '#fff3e0';
+            setTimeout(() => { surpriseBox.style.backgroundColor = '#fff0d4'; }, 400);
+        }
+        
+        // launch balloons and confetti burst for the big celebration
+        launchBalloons(22);
+        burstExtraConfetti(65);
+        
+        // additional nice toast message specifically
+        const toastMsg = document.createElement('div');
+        toastMsg.innerText = '🎂🥳 Happy Birthday, Maame Efuaa Banyiwa! 🥳🎂';
+        toastMsg.style.position = 'fixed';
+        toastMsg.style.bottom = '25%';
+        toastMsg.style.left = '50%';
+        toastMsg.style.transform = 'translateX(-50%)';
+        toastMsg.style.backgroundColor = '#ffc285';
+        toastMsg.style.color = '#732c0e';
+        toastMsg.style.fontWeight = 'bold';
+        toastMsg.style.padding = '14px 28px';
+        toastMsg.style.borderRadius = '60px';
+        toastMsg.style.fontSize = '1.2rem';
+        toastMsg.style.fontFamily = 'Quicksand, sans-serif';
+        toastMsg.style.zIndex = '999';
+        toastMsg.style.boxShadow = '0 10px 20px rgba(0,0,0,0.2)';
+        toastMsg.style.backdropFilter = 'blur(4px)';
+        toastMsg.style.border = '2px solid #fff3cf';
+        toastMsg.style.whiteSpace = 'nowrap';
+        document.body.appendChild(toastMsg);
+        setTimeout(() => {
+            toastMsg.style.opacity = '0';
+            toastMsg.style.transition = 'opacity 0.5s';
+            setTimeout(() => toastMsg.remove(), 600);
+        }, 2200);
+        
+        // also extra sparkle around the card
+        const cardArea = document.querySelector('.birthday-card');
+        for(let s=0; s<10; s++){
+            const star = document.createElement('div');
+            star.innerHTML = '🌟';
+            star.style.position = 'fixed';
+            star.style.left = (Math.random() * window.innerWidth) + 'px';
+            star.style.top = (Math.random() * window.innerHeight) + 'px';
+            star.style.fontSize = '1.2rem';
+            star.style.pointerEvents = 'none';
+            star.style.zIndex = '999';
+            star.style.opacity = '0.9';
+            star.style.animation = 'sparkPop 1s ease-out forwards';
+            document.body.appendChild(star);
+            setTimeout(() => star.remove(), 1000);
+        }
+    });
+
+    // fun interactive cake click: blow candles effect
+    const cakeSection = document.querySelector('.cake-section');
+    if (cakeSection) {
+        cakeSection.addEventListener('click', (e) => {
+            // a little interactive "blow" effect
+            const candleText = document.querySelector('.candle-count');
+            if (candleText) {
+                candleText.style.transform = 'scale(0.95)';
+                candleText.innerHTML = '<i class="fas fa-candle-holder"></i> ✨ Wish granted! ✨ <i class="fas fa-candle-holder"></i>';
+                setTimeout(() => {
+                    candleText.innerHTML = '<i class="fas fa-candle-holder"></i> Blow a candle, make a wish <i class="fas fa-candle-holder"></i>';
+                    candleText.style.transform = 'scale(1)';
+                }, 2000);
+                // Launch mini balloons on cake click
+                launchBalloons(6);
+                burstExtraConfetti(20);
+                const msg = document.createElement('div');
+                msg.innerText = '🎶 Happy Birthday to you! 🎶';
+                msg.style.position = 'fixed';
+                msg.style.bottom = '40%';
+                msg.style.left = '50%';
+                msg.style.transform = 'translateX(-50%)';
+                msg.style.backgroundColor = '#ffdd99';
+                msg.style.padding = '8px 18px';
+                msg.style.borderRadius = '40px';
+                msg.style.fontWeight = 'bold';
+                msg.style.fontSize = '0.9rem';
+                msg.style.zIndex = '200';
+                msg.style.opacity = '0.9';
+                document.body.appendChild(msg);
+                setTimeout(() => msg.remove(), 1500);
+            }
+        });
+    }
+
+    // also let the hero area have some floating heart effect on click
+    const heroArea = document.querySelector('.hero');
+    if (heroArea) {
+        heroArea.addEventListener('click', (e) => {
+            for (let i = 0; i < 8; i++) {
+                const heart = document.createElement('div');
+                heart.innerHTML = '❤️';
+                heart.style.position = 'fixed';
+                heart.style.left = (e.clientX + (Math.random() - 0.5) * 60) + 'px';
+                heart.style.top = (e.clientY + (Math.random() - 0.5) * 40) + 'px';
+                heart.style.fontSize = '1.3rem';
+                heart.style.pointerEvents = 'none';
+                heart.style.opacity = '0.8';
+                heart.style.animation = 'floatUp 1.2s ease-out forwards';
+                document.body.appendChild(heart);
+                setTimeout(() => heart.remove(), 1200);
+            }
+        });
+    }
+
+    // initial welcome balloons and confetti flutter
+    window.addEventListener('load', () => {
+        surpriseBox.style.display = 'none';
+        setTimeout(() => {
+            launchBalloons(12);
+            // small confetti burst for entrance
+            burstExtraConfetti(35);
+        }, 400);
+        console.log("%c🎉✨ HAPPY BIRTHDAY MAAME EFUAA BANYIWA! ✨🎉", "color: #e96b2c; font-size: 17px; font-weight: bold;");
+        console.log("%cMay this year be your most brilliant and joyful yet! 🌟🎂", "color: #d9832b; font-size: 14px;");
+    });
+</script>
+</body>
+</html>
